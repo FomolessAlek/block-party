@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "currency": {
+      "label": "Price currency",
+      "type": "enum",
+      "default": "USD",
+      "options": [
+        { "value": "USD", "label": "US dollar" },
+        { "value": "EUR", "label": "Euro" },
+        { "value": "GBP", "label": "British pound" },
+        { "value": "CAD", "label": "Canadian dollar" },
+        { "value": "CHF", "label": "Swiss franc" },
+        { "value": "AUD", "label": "Australian dollar" },
+        { "value": "JPY", "label": "Japanese yen" }
+      ]
+    },
+    "alert": {
+      "label": "Blink the light on a new block",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

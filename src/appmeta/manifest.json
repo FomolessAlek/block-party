@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.fomolessalek.blocks",
+  "name": "Block Party",
+  "version": "1.0.0",
+  "api_version": "27.9.0",
+  "description": "Bitcoin blocks, fees and the halving countdown",
+  "author": "Alessandro"
+}

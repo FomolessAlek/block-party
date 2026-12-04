@@ -1,0 +1,19 @@
+{
+  "name": "block-party",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bitcoin blocks, fees and the halving countdown",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "build": "busy-cli build"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "0.6.0",
+    "typescript": "~6.0.3",
+    "vite": "8.1.4"
+  },
+  "dependencies": {
+    "@busy-app/busy-lib": "^1.0.1"
+  }
+}
