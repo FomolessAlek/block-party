@@ -28,9 +28,6 @@ Press Back to quit.
 
 ## Build
 
-```sh
-npm ci
-npx busy-cli build
-```
+Run npm ci, then npx busy-cli build.
 
 License: MIT
